@@ -12,7 +12,7 @@ $ cat now.txt
 CS50P (Harvard) · building small backend tools
 
 $ ls projects/
-cabin-tracker/   # QR cleaning tracker · FastAPI · 473 tests · CI
+cabin-tracker/   # QR cleaning tracker · FastAPI · 475 tests · CI
 boru-learning/   # Python learning log and mini projects
 ```
 
