@@ -13,6 +13,7 @@ CS50P (Harvard) · building small backend tools
 
 $ ls projects/
 cabin-tracker/   # QR cleaning tracker · FastAPI · 475 tests · CI
+mindpalace/      # second-brain kit for AI coding agents · v1.3.0 · CI
 boru-learning/   # Python learning log and mini projects
 ```
 
